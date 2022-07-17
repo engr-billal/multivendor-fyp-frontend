@@ -32,6 +32,11 @@ import MessageBox from './components/MessageBox'
 import MapScreen from './screens/MapScreen'
 import DashboardScreen from './screens/DashboardScreen'
 import SupportScreen from './screens/SupportScreen'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
+
 // import ChatBox from './components/ChatBox'
 
 function App() {
@@ -281,4 +286,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
